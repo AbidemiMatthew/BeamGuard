@@ -1,0 +1,76 @@
+seed: 7
+device: auto
+data_root: /path/to/BeamGuard_cache/standardized
+manifest_csv: /path/to/BeamGuard_cache/metadata/manifest_s32s33.csv
+protocol: joint_day_night
+target_shot_frac: null
+modalities: &id002
+- image
+- radar
+- lidar
+- gps
+- power
+num_beams: 64
+history: 8
+horizon: 5
+stride: 1
+image_size:
+- 224
+- 224
+radar_size:
+- 128
+- 128
+lidar_size:
+- 128
+- 128
+gps_dim: 4
+radar_channels: 4
+lidar_channels: 1
+d_model: 256
+num_heads: 4
+num_layers_fusion: 2
+num_layers_history: 2
+num_layers_decoder: 2
+dropout: 0.1
+pretrained_backbones: false
+power_loss_weight: 1.0
+dist_loss_weight: 0.25
+dist_sigma: 2.0
+epochs: 12
+batch_size: 2
+num_workers: 0
+lr: 0.0001
+weight_decay: 0.0001
+grad_clip: 1.0
+patience: 4
+output_dir: /path/to/BeamGuard_cache/results/width_ablation_anchor/fixed_w5
+planner:
+  widths: &id001
+  - 5
+  width_gain:
+  - 1.0
+  - 0.95
+  - 0.9
+  top_k_centers: 10
+  outage_threshold: 0.4
+  risk_budget: 0.1
+  switch_penalty: 0.02
+  width_penalty: 0.01
+  risk_penalty: 0.5
+  hard_risk_cap: 0.5
+  virtual_beamwidths: *id001
+  beamwidths: *id001
+  beam_widths: *id001
+  planner_widths: *id001
+  W: *id001
+modalities_active: *id002
+power_budget_L: 64
+power_sampling_policy: full
+use_power_observation_mask: false
+calibration_mode: auto
+virtual_beamwidths: *id001
+beamwidths: *id001
+beam_widths: *id001
+planner_widths: *id001
+widths: *id001
+W: *id001

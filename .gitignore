@@ -1,0 +1,81 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Editors and operating-system metadata
+.DS_Store
+._*
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build products
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.bak_*
+tmp/
+temp/
+
+# Experimental outputs
+results/
+outputs/
+runs/
+checkpoints/
+wandb/
+tensorboard/
+publication_evidence*/
+reproducibility_audit/
+
+# Raw and standardized datasets
+data/
+datasets/
+cache/
+BeamGuard_cache/
+standardized/
+raw/
+downloads/
+
+# Models and scientific data arrays
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npy
+*.npz
+*.mat
+*.pcd
+*.h5
+*.hdf5
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+secrets*

@@ -1,0 +1,5 @@
+scenario,segment_id,frame_idx,raw_frame_id,timestamp_ms,best_beam,image_path,radar_path,lidar_path,gps_path,power_path,segment
+31,0,0,0,0,0,scenario31/image/block_0000/000000.npy,scenario31/radar/block_0000/000000.npy,scenario31/lidar/block_0000/000000.npy,scenario31/gps/block_0000/000000.npy,scenario31/power/block_0000/000000.npy,0
+34,0,0,0,0,0,scenario34/image/block_0000/000000.npy,scenario34/radar/block_0000/000000.npy,scenario34/lidar/block_0000/000000.npy,scenario34/gps/block_0000/000000.npy,scenario34/power/block_0000/000000.npy,0
+32,0,0,0,0,0,scenario32/image/block_0000/000000.npy,scenario32/radar/block_0000/000000.npy,scenario32/lidar/block_0000/000000.npy,scenario32/gps/block_0000/000000.npy,scenario32/power/block_0000/000000.npy,0
+33,0,0,0,0,0,scenario33/image/block_0000/000000.npy,scenario33/radar/block_0000/000000.npy,scenario33/lidar/block_0000/000000.npy,scenario33/gps/block_0000/000000.npy,scenario33/power/block_0000/000000.npy,0

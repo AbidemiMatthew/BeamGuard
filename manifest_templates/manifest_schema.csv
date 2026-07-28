@@ -1,0 +1,1 @@
+scenario,segment_id,frame_idx,raw_frame_id,timestamp_ms,best_beam,image_path,radar_path,lidar_path,gps_path,power_path,segment

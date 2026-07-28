@@ -1,0 +1,420 @@
+{
+  "cfg": "/path/to/BeamGuard/configs/s32s33_t7_ablation_base.yaml",
+  "split": "train",
+  "samples_checked": 16,
+  "modalities_active": [
+    "image",
+    "radar",
+    "lidar",
+    "gps",
+    "power"
+  ],
+  "power_active": true,
+  "power_budget_L": 64,
+  "power_sampling_policy": "full",
+  "use_power_observation_mask": false,
+  "issues": [],
+  "sample_checks": [
+    {
+      "idx": 0,
+      "segment_id": "block_0000",
+      "history_frame_idx_start": 0,
+      "future_frame_idx_start": 8,
+      "keys": [
+        "beam_future",
+        "best_beam_hist",
+        "future_frame_idx_start",
+        "gps_hist",
+        "history_frame_idx_start",
+        "image_hist",
+        "lidar_hist",
+        "power_future",
+        "power_hist",
+        "radar_hist",
+        "scenario",
+        "segment_id"
+      ],
+      "power_hist_shape": [
+        8,
+        64
+      ],
+      "power_hist_mask_shape": null
+    },
+    {
+      "idx": 1,
+      "segment_id": "block_0000",
+      "history_frame_idx_start": 1,
+      "future_frame_idx_start": 9,
+      "keys": [
+        "beam_future",
+        "best_beam_hist",
+        "future_frame_idx_start",
+        "gps_hist",
+        "history_frame_idx_start",
+        "image_hist",
+        "lidar_hist",
+        "power_future",
+        "power_hist",
+        "radar_hist",
+        "scenario",
+        "segment_id"
+      ],
+      "power_hist_shape": [
+        8,
+        64
+      ],
+      "power_hist_mask_shape": null
+    },
+    {
+      "idx": 2,
+      "segment_id": "block_0000",
+      "history_frame_idx_start": 2,
+      "future_frame_idx_start": 10,
+      "keys": [
+        "beam_future",
+        "best_beam_hist",
+        "future_frame_idx_start",
+        "gps_hist",
+        "history_frame_idx_start",
+        "image_hist",
+        "lidar_hist",
+        "power_future",
+        "power_hist",
+        "radar_hist",
+        "scenario",
+        "segment_id"
+      ],
+      "power_hist_shape": [
+        8,
+        64
+      ],
+      "power_hist_mask_shape": null
+    },
+    {
+      "idx": 3,
+      "segment_id": "block_0000",
+      "history_frame_idx_start": 3,
+      "future_frame_idx_start": 11,
+      "keys": [
+        "beam_future",
+        "best_beam_hist",
+        "future_frame_idx_start",
+        "gps_hist",
+        "history_frame_idx_start",
+        "image_hist",
+        "lidar_hist",
+        "power_future",
+        "power_hist",
+        "radar_hist",
+        "scenario",
+        "segment_id"
+      ],
+      "power_hist_shape": [
+        8,
+        64
+      ],
+      "power_hist_mask_shape": null
+    },
+    {
+      "idx": 4,
+      "segment_id": "block_0000",
+      "history_frame_idx_start": 4,
+      "future_frame_idx_start": 12,
+      "keys": [
+        "beam_future",
+        "best_beam_hist",
+        "future_frame_idx_start",
+        "gps_hist",
+        "history_frame_idx_start",
+        "image_hist",
+        "lidar_hist",
+        "power_future",
+        "power_hist",
+        "radar_hist",
+        "scenario",
+        "segment_id"
+      ],
+      "power_hist_shape": [
+        8,
+        64
+      ],
+      "power_hist_mask_shape": null
+    },
+    {
+      "idx": 5,
+      "segment_id": "block_0000",
+      "history_frame_idx_start": 5,
+      "future_frame_idx_start": 13,
+      "keys": [
+        "beam_future",
+        "best_beam_hist",
+        "future_frame_idx_start",
+        "gps_hist",
+        "history_frame_idx_start",
+        "image_hist",
+        "lidar_hist",
+        "power_future",
+        "power_hist",
+        "radar_hist",
+        "scenario",
+        "segment_id"
+      ],
+      "power_hist_shape": [
+        8,
+        64
+      ],
+      "power_hist_mask_shape": null
+    },
+    {
+      "idx": 6,
+      "segment_id": "block_0000",
+      "history_frame_idx_start": 6,
+      "future_frame_idx_start": 14,
+      "keys": [
+        "beam_future",
+        "best_beam_hist",
+        "future_frame_idx_start",
+        "gps_hist",
+        "history_frame_idx_start",
+        "image_hist",
+        "lidar_hist",
+        "power_future",
+        "power_hist",
+        "radar_hist",
+        "scenario",
+        "segment_id"
+      ],
+      "power_hist_shape": [
+        8,
+        64
+      ],
+      "power_hist_mask_shape": null
+    },
+    {
+      "idx": 7,
+      "segment_id": "block_0000",
+      "history_frame_idx_start": 7,
+      "future_frame_idx_start": 15,
+      "keys": [
+        "beam_future",
+        "best_beam_hist",
+        "future_frame_idx_start",
+        "gps_hist",
+        "history_frame_idx_start",
+        "image_hist",
+        "lidar_hist",
+        "power_future",
+        "power_hist",
+        "radar_hist",
+        "scenario",
+        "segment_id"
+      ],
+      "power_hist_shape": [
+        8,
+        64
+      ],
+      "power_hist_mask_shape": null
+    },
+    {
+      "idx": 8,
+      "segment_id": "block_0000",
+      "history_frame_idx_start": 8,
+      "future_frame_idx_start": 16,
+      "keys": [
+        "beam_future",
+        "best_beam_hist",
+        "future_frame_idx_start",
+        "gps_hist",
+        "history_frame_idx_start",
+        "image_hist",
+        "lidar_hist",
+        "power_future",
+        "power_hist",
+        "radar_hist",
+        "scenario",
+        "segment_id"
+      ],
+      "power_hist_shape": [
+        8,
+        64
+      ],
+      "power_hist_mask_shape": null
+    },
+    {
+      "idx": 9,
+      "segment_id": "block_0000",
+      "history_frame_idx_start": 9,
+      "future_frame_idx_start": 17,
+      "keys": [
+        "beam_future",
+        "best_beam_hist",
+        "future_frame_idx_start",
+        "gps_hist",
+        "history_frame_idx_start",
+        "image_hist",
+        "lidar_hist",
+        "power_future",
+        "power_hist",
+        "radar_hist",
+        "scenario",
+        "segment_id"
+      ],
+      "power_hist_shape": [
+        8,
+        64
+      ],
+      "power_hist_mask_shape": null
+    },
+    {
+      "idx": 10,
+      "segment_id": "block_0000",
+      "history_frame_idx_start": 10,
+      "future_frame_idx_start": 18,
+      "keys": [
+        "beam_future",
+        "best_beam_hist",
+        "future_frame_idx_start",
+        "gps_hist",
+        "history_frame_idx_start",
+        "image_hist",
+        "lidar_hist",
+        "power_future",
+        "power_hist",
+        "radar_hist",
+        "scenario",
+        "segment_id"
+      ],
+      "power_hist_shape": [
+        8,
+        64
+      ],
+      "power_hist_mask_shape": null
+    },
+    {
+      "idx": 11,
+      "segment_id": "block_0000",
+      "history_frame_idx_start": 11,
+      "future_frame_idx_start": 19,
+      "keys": [
+        "beam_future",
+        "best_beam_hist",
+        "future_frame_idx_start",
+        "gps_hist",
+        "history_frame_idx_start",
+        "image_hist",
+        "lidar_hist",
+        "power_future",
+        "power_hist",
+        "radar_hist",
+        "scenario",
+        "segment_id"
+      ],
+      "power_hist_shape": [
+        8,
+        64
+      ],
+      "power_hist_mask_shape": null
+    },
+    {
+      "idx": 12,
+      "segment_id": "block_0000",
+      "history_frame_idx_start": 12,
+      "future_frame_idx_start": 20,
+      "keys": [
+        "beam_future",
+        "best_beam_hist",
+        "future_frame_idx_start",
+        "gps_hist",
+        "history_frame_idx_start",
+        "image_hist",
+        "lidar_hist",
+        "power_future",
+        "power_hist",
+        "radar_hist",
+        "scenario",
+        "segment_id"
+      ],
+      "power_hist_shape": [
+        8,
+        64
+      ],
+      "power_hist_mask_shape": null
+    },
+    {
+      "idx": 13,
+      "segment_id": "block_0000",
+      "history_frame_idx_start": 13,
+      "future_frame_idx_start": 21,
+      "keys": [
+        "beam_future",
+        "best_beam_hist",
+        "future_frame_idx_start",
+        "gps_hist",
+        "history_frame_idx_start",
+        "image_hist",
+        "lidar_hist",
+        "power_future",
+        "power_hist",
+        "radar_hist",
+        "scenario",
+        "segment_id"
+      ],
+      "power_hist_shape": [
+        8,
+        64
+      ],
+      "power_hist_mask_shape": null
+    },
+    {
+      "idx": 14,
+      "segment_id": "block_0000",
+      "history_frame_idx_start": 14,
+      "future_frame_idx_start": 22,
+      "keys": [
+        "beam_future",
+        "best_beam_hist",
+        "future_frame_idx_start",
+        "gps_hist",
+        "history_frame_idx_start",
+        "image_hist",
+        "lidar_hist",
+        "power_future",
+        "power_hist",
+        "radar_hist",
+        "scenario",
+        "segment_id"
+      ],
+      "power_hist_shape": [
+        8,
+        64
+      ],
+      "power_hist_mask_shape": null
+    },
+    {
+      "idx": 15,
+      "segment_id": "block_0000",
+      "history_frame_idx_start": 15,
+      "future_frame_idx_start": 23,
+      "keys": [
+        "beam_future",
+        "best_beam_hist",
+        "future_frame_idx_start",
+        "gps_hist",
+        "history_frame_idx_start",
+        "image_hist",
+        "lidar_hist",
+        "power_future",
+        "power_hist",
+        "radar_hist",
+        "scenario",
+        "segment_id"
+      ],
+      "power_hist_shape": [
+        8,
+        64
+      ],
+      "power_hist_mask_shape": null
+    }
+  ],
+  "n_issues": 0
+}

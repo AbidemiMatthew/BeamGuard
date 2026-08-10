@@ -2,22 +2,23 @@ cff-version: 1.2.0
 message: "If you use BeamGuard, please cite this software and the associated article."
 title: "BeamGuard: Risk-Aware Multimodal Beam Forecasting and Adaptive Virtual Beamwidth Control for 6G mmWave V2I Links"
 type: software
-version: 1.0.0
+version: "1.0.0"
 license: MIT
+repository-code: "https://github.com/AbidemiMatthew/BeamGuard"
+url: "https://github.com/AbidemiMatthew/BeamGuard"
 abstract: >-
   BeamGuard is a multimodal sensing-aided framework for future beam
   forecasting and risk-aware virtual beamwidth control in 6G
   millimeter-wave vehicle-to-infrastructure links.
 authors:
   - family-names: "Orimogunje"
-    given-names: "Abidemi"
+    given-names: "Abidemi Matthew"
     affiliation: "African Center of Excellence in Internet of Things, University of Rwanda"
-repository-code: "https://github.com/AbidemiMatthew/BeamGuard"
 keywords:
-  - 6G
-  - beam management
-  - beam prediction
-  - millimeter wave
-  - multimodal sensing
-  - vehicle-to-infrastructure
-  - virtual beamwidth control
+  - "6G"
+  - "beam management"
+  - "beam prediction"
+  - "millimeter wave"
+  - "multimodal sensing"
+  - "vehicle-to-infrastructure"
+  - "virtual beamwidth control"
